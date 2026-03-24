@@ -1,0 +1,8 @@
+<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- ALBET Icon — Final v2 Light -->
+  <path d="M40 6 L70 22 L70 58 L40 74 L10 58 L10 22 Z" stroke="#cccccc" stroke-width="2" fill="none" stroke-linejoin="miter"/>
+  <path d="M20 54 L40 20 L60 54 Z" fill="#00b892" opacity="0.1"/>
+  <path d="M20 54 L40 20 L60 54 Z" stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linejoin="miter"/>
+  <circle cx="70" cy="22" r="4.5" fill="#00b892"/>
+  <circle cx="10" cy="58" r="4.5" fill="#1a1a1a"/>
+</svg>
