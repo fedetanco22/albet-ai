@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "inteligencia artificial",
     "automatizaciones",
     "ChatGPT",
+    "Claude Code",
     "productividad",
     "Argentina",
   ],
